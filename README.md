@@ -1,4 +1,4 @@
-# 🔍 Observability Agent
+# 🔍 InsightOps AI - Observability Agent
 
 > An intelligent multi-agent system powered by Google ADK for comprehensive Grafana observability analysis with automatic summarization and GitHub integration.
 
